@@ -58,20 +58,20 @@
     "three": "^0.187.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@gltf-transform/core": "4.5.1",
     "@gltf-transform/extensions": "4.5.1",
-    "@playwright/test": "^1.65.0",
-    "@tailwindcss/postcss": "^4.3.4",
+    "@playwright/test": "^1.65.1",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/d3-geo": "^3.1.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.1",
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.187.0",
     "draco3d": "1.5.9",
-    "mapshaper": "^0.7.101",
-    "oxfmt": "^0.76.0",
-    "oxlint": "^1.91.0",
-    "tailwindcss": "^4.3.4",
+    "mapshaper": "^0.8.10",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
+    "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   },
   "engines": {

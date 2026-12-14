@@ -254,8 +254,8 @@ importers:
         specifier: 1.5.9
         version: 1.5.9
       mapshaper:
-        specifier: ^0.8.19
-        version: 0.8.19(@types/geojson@7946.0.16)(@types/node@26.6.5)
+        specifier: ^0.8.21
+        version: 0.8.21(@types/geojson@7946.0.16)(@types/node@26.6.5)
       oxfmt:
         specifier: ^0.81.0
         version: 0.81.0
@@ -2031,8 +2031,8 @@ packages:
     resolution: {integrity: sha512-7manvqXeNoN0mKRzenYDopkb3VW9j7iag45RvopkOVFZ7c+La7CBWtK8eBS5bKrI6NyxqAIxPxIG1PMcotcY1w==}
     engines: {node: '>=16.14.0', npm: '>=8.1.0'}
 
-  mapshaper@0.8.19:
-    resolution: {integrity: sha512-4zB5u85F272SbuY3Z8UnzjhVuPkep8g/MBnQTuT8zvRbSI/W41hFg+LbpkcXG636QzGmfSUBbw5wB8l0j+xNtA==}
+  mapshaper@0.8.21:
+    resolution: {integrity: sha512-aZCjshXXkuN3Ev4UUU/hsb/ae9VYV1nDiKtYOaRJ4eTWBnllkJ8Jf6/1oPVF1px0eHNzMW9ic5XGvkaAynmN5Q==}
     engines: {node: '>=20.11.0'}
     hasBin: true
 
@@ -4140,7 +4140,7 @@ snapshots:
       - react
       - use-sync-external-store
 
-  mapshaper@0.8.19(@types/geojson@7946.0.16)(@types/node@26.6.5):
+  mapshaper@0.8.21(@types/geojson@7946.0.16)(@types/node@26.6.5):
     dependencies:
       '@bokuweb/zstd-wasm': 0.0.27
       '@ngageoint/geopackage': 4.2.10(@types/node@26.6.5)

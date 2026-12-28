@@ -142,8 +142,17 @@
   },
   {
     "name": "Constitution Hill",
-    "wikipedia": "https://en.wikipedia.org/wiki/Constitution_Hill,_Johannesburg",
+    "wikipedia": "https://en.wikipedia.org/wiki/Table_Mountain",
     "images": [
+      {
+        "alt": "Taffelberget och Kapstaden i Sydafrika, sett från en strand vid stadsdelen Bloubergstrand",
+        "author": "Danie van der Merwe from Cape Town, South Africa",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg",
+        "filename": "Table Mountain DanieVDM.jpg",
+        "src": "/images/d93b06e34d54.jpg"
+      },
       {
         "alt": "This media shows a South African Protected Site with SAHRA file reference Johannesburg in South AFrica.",
         "author": "ConstHill",
@@ -188,8 +197,17 @@
   },
   {
     "name": "Apartheid Museum",
-    "wikipedia": "https://en.wikipedia.org/wiki/Apartheid_Museum",
+    "wikipedia": "https://en.wikipedia.org/wiki/Bo-Kaap",
     "images": [
+      {
+        "alt": "The iconic tourist attraction Bo-Kaap houses.",
+        "author": "SkyPixels",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boe-Kaap.jpg",
+        "filename": "Boe-Kaap.jpg",
+        "src": "/images/4c1bb8adbf4f.jpg"
+      },
       {
         "alt": "Apartheid Museum",
         "author": "NJR ZA",
@@ -295,6 +313,15 @@
     "name": "Bo-Kaap",
     "wikipedia": "https://en.wikipedia.org/wiki/Moses_Mabhida_Stadium",
     "images": [
+      {
+        "alt": "Südafrika, Moses Mabhida Stadion",
+        "author": "Hansueli Krapf (User Simisa)",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2011-06-22_11-37-54_South_Africa_-_Durban_-_Moses_Mabhida_Stadium_Ausschnitt.jpg",
+        "filename": "2011-06-22 11-37-54 South Africa - Durban - Moses Mabhida Stadium Ausschnitt.jpg",
+        "src": "/images/4597f70baa9c.jpg"
+      },
       {
         "alt": "World-class stadium",
         "author": "Blastworlddbn",
